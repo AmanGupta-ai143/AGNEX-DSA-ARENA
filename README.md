@@ -6,33 +6,74 @@ AGNEX is a DSA learning, practice, and progress-tracking platform designed to he
 
 ## Project Vision
 
-To provide students with a structured environment where they can organise coding practice, track learning progress, and prepare for technical interviews and placements.
+To provide students with a structured environment where they can practise coding questions, follow popular DSA sheets, monitor their progress, and build consistent problem-solving habits.
 
 ## Planned Features
 
-- Structured DSA sheets
-- Topic-wise coding questions
-- Difficulty-based filtering
-- Question completion tracking
-- Bookmarks
-- Personal learning notes
-- Progress dashboard and analytics
-- Learning streaks
+- Structured DSA sheets.
+- Topic-wise coding questions.
+- Difficulty-based filtering.
+- Question completion tracking.
+- Bookmarks and personal notes.
+- Progress dashboard and analytics.
+- Learning streaks and activity tracking.
 
 ## Technology Stack
 
-- Frontend: React.js, TypeScript
-- Build Tool: Vite
-- Styling: Tailwind CSS
-- Routing: React Router
-- Backend Services: Supabase
-- Database: PostgreSQL
-- Version Control: Git and GitHub
+### Currently Implemented
+- React
+- TypeScript
+- Vite
+- CSS
+- Git and GitHub (local Git repository initialised)
 
-## Development Status
+### Planned
+- Supabase
+- PostgreSQL
+- Tailwind CSS
+- Supabase Authentication
+- PostgreSQL Row Level Security (RLS)
 
-Project initialisation in progress.
+## Current Development Status
 
-## Project Motto
+**Phase 1: Project Foundation and Initial Frontend**
 
-**Think. Code. Conquer.**
+Completed:
+- Git repository initialisation.
+- React + TypeScript + Vite setup.
+- Initial AGNEX landing page.
+- Navigation bar and hero section.
+- Features section and DSA Sheets section.
+- Get Started section and footer.
+- Basic responsive styling.
+
+Development is ongoing. Backend integration, database setup, authentication, and other planned features will be implemented progressively.
+
+## Key Project Structure
+
+```text
+AGNEX/
+|-- public/
+|-- src/
+|   |-- assets/
+|   |-- App.tsx
+|   |-- App.css
+|   |-- index.css
+|   |-- main.tsx
+|-- .gitignore
+|-- eslint.config.js
+|-- index.html
+|-- package.json
+|-- package-lock.json
+|-- tsconfig.json
+|-- tsconfig.app.json
+|-- tsconfig.node.json
+|-- vite.config.ts
+|-- README.md
+```
+
+## Project Goal
+
+Build AGNEX from the ground up while learning frontend development, backend integration, database management, security, testing, scalability, and deployment.
+
+The project will be developed incrementally, with a focus on security, data safety, reliability, maintainability, and a good user experience.
