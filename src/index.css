@@ -1,0 +1,160 @@
+/* =====================================================
+   AGNEX DESIGN TOKENS AND BASE STYLES
+   Fonts are bundled in main.tsx (no external requests).
+   ===================================================== */
+
+:root {
+  /* Theme-dependent colours */
+  color-scheme: dark;
+  --text-strong: #fafafa;
+  --nav-bg: rgba(20, 20, 22, 0.94);
+  --code-text: #e4e4e7;
+  --code-line-number: #6b6b76;
+  --toggle-on-text: #e0e7ff;
+  --warn-text: #fcd34d;
+  --error-text: #fda4af;
+  --success-text: #6ee7b7;
+  --easy-text: #34d399;
+  --medium-text: #fbbf24;
+  --hard-text: #fb7185;
+
+  /* Surfaces: neutral charcoal-gray dark mode */
+  --bg: #121214;
+  --bg-raised: #18181b;
+  --surface: #1e1e22;
+  --surface-2: #27272a;
+  --track: #2e2e33;
+
+  /* Lines */
+  --border: #2c2c31;
+  --border-strong: #3f3f46;
+  --grid-line: rgba(255, 255, 255, 0.03);
+
+  /* Text */
+  --text: #f4f4f5;
+  --text-soft: #d4d4d8;
+  --muted: #9a9aa4;
+
+  /* Brand: indigo, with cyan as the "terminal" accent */
+  --accent-deep: #4f46e5;
+  --accent: #6366f1;
+  --accent-strong: #818cf8;
+  --cyan: #22d3ee;
+
+  /* Code syntax colours */
+  --syntax-keyword: #c4b5fd;
+  --syntax-function: #38bdf8;
+  --syntax-number: #fbbf24;
+  --syntax-comment: #71717a;
+
+  --font-body: 'Inter Variable', 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', 'Inter Variable', system-ui, sans-serif;
+  --font-code: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  --gutter: 9%;
+  --header-height: 72px;
+
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Light theme: same token names, new values */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f6f7fc;
+  --bg-raised: #eef0f8;
+  --surface: #ffffff;
+  --surface-2: #f1f3fa;
+  --track: #e2e6f3;
+  --border: #dce0ee;
+  --border-strong: #bcc4dc;
+  --grid-line: rgba(79, 70, 229, 0.07);
+  --text: #121831;
+  --text-soft: #343d5c;
+  --muted: #56607f;
+  --accent-strong: #4f46e5;
+  --cyan: #0e7490;
+  --syntax-keyword: #6d28d9;
+  --syntax-function: #0e7490;
+  --syntax-number: #a14a07;
+  --syntax-comment: #5f6b8c;
+  --text-strong: #0b1026;
+  --nav-bg: rgba(255, 255, 255, 0.96);
+  --code-text: #1e2746;
+  --code-line-number: #8a93ae;
+  --toggle-on-text: #3730a3;
+  --warn-text: #854d0e;
+  --error-text: #be123c;
+  --success-text: #047857;
+  --easy-text: #047857;
+  --medium-text: #a14a07;
+  --hard-text: #be123c;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --gutter: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  :root {
+    --gutter: 16px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+/* Faint engineering-paper grid that fades out toward the bottom. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, #000, transparent 85%);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.45);
+  color: #fff;
+}
