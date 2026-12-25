@@ -3724,3 +3724,89 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* =====================================================
+   PHASE 7 — DSA DASHBOARD & ANALYTICS
+   ===================================================== */
+
+.dash-diff-val {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 22px;
+}
+
+.dash-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.dash-heatmap {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(7, 1fr);
+  gap: 4px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.dash-heat-cell {
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+  background: var(--track);
+  display: block;
+}
+
+.dash-heat-cell[data-level='1'] {
+  background: color-mix(in srgb, var(--accent) 35%, var(--track));
+}
+
+.dash-heat-cell[data-level='2'] {
+  background: color-mix(in srgb, var(--accent) 60%, var(--track));
+}
+
+.dash-heat-cell[data-level='3'] {
+  background: color-mix(in srgb, var(--accent) 82%, var(--track));
+}
+
+.dash-heat-cell[data-level='4'] {
+  background: var(--accent-strong);
+}
+
+.dash-stage-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+  gap: 12px 18px;
+}
+
+.dash-stage-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dash-stage-item__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.dash-stage-item .progress-bar {
+  height: 6px;
+  background: var(--track);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.dash-stage-item .progress-bar__fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 999px;
+}

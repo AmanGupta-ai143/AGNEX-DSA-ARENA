@@ -7,6 +7,7 @@ import {
 } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { readEditorPrefs, writeEditorPrefs, type EditorThemeId } from '../../arena/editorPrefs.ts'
+import { executeJudgeRequest, isJudgeConfigured } from '../../arena/judgeClient.ts'
 import { useArenaProgress } from '../../arena/progressStore.ts'
 import {
   ARENA_QUESTION_BANK,
@@ -125,14 +126,17 @@ function ArenaProblemWorkspace({ question }: { question: ArenaPublicQuestion }) 
     setCode(getStarterCode(question, prefs.language))
   }
 
-  function handleJudgeClick(action: 'run' | 'submit') {
+  async function handleJudgeClick(action: 'run' | 'submit') {
     setConsoleOpen(true)
     setConsoleTab('result')
-    setJudgeMessage(
-      action === 'run'
-        ? 'Sample test execution is not connected yet. Live isolated judge execution arrives in Phase 8.'
-        : 'Submissions are not evaluated yet. Use the status pill in the top bar to track manual progress until Phase 8 Online Judge integration.',
-    )
+    setJudgeMessage('Sending to isolated judge...')
+    const res = await executeJudgeRequest({
+      questionId: question.id,
+      mode: action,
+      language: prefs.language,
+      code,
+    })
+    setJudgeMessage(`${res.verdict}: ${res.message}`)
   }
 
   function handleDividerPointerDown(event: ReactPointerEvent<HTMLDivElement>) {
@@ -213,18 +217,18 @@ function ArenaProblemWorkspace({ question }: { question: ArenaPublicQuestion }) 
           <button
             type="button"
             className="lc-run-btn"
-            onClick={() => handleJudgeClick('run')}
-            title="Live judge execution arrives in Phase 8"
+            onClick={() => void handleJudgeClick('run')}
+            title={isJudgeConfigured ? 'Run sample tests' : 'Requires VITE_JUDGE_API_URL'}
           >
-            Run <span className="lc-soon-tag">Soon</span>
+            Run {!isJudgeConfigured && <span className="lc-soon-tag">Soon</span>}
           </button>
           <button
             type="button"
             className="lc-submit-btn"
-            onClick={() => handleJudgeClick('submit')}
-            title="Live judge submission arrives in Phase 8"
+            onClick={() => void handleJudgeClick('submit')}
+            title={isJudgeConfigured ? 'Submit solution' : 'Requires VITE_JUDGE_API_URL'}
           >
-            Submit <span className="lc-soon-tag">Soon</span>
+            Submit {!isJudgeConfigured && <span className="lc-soon-tag">Soon</span>}
           </button>
         </div>
 
