@@ -1,79 +1,38 @@
 # AGNEX
 
-### Think. Code. Conquer.
+**Think. Code. Conquer.**
 
-AGNEX is a DSA learning, practice, and progress-tracking platform designed to help students organise their Data Structures and Algorithms preparation.
+AGNEX is a directory of popular DSA preparation sheets. Each card links to the sheet on
+its original website. AGNEX does not store or reproduce any sheet's questions.
 
-## Project Vision
+Built with React, TypeScript and Vite. Accounts use Supabase and are optional.
 
-To provide students with a structured environment where they can practise coding questions, follow popular DSA sheets, monitor their progress, and build consistent problem-solving habits.
+## Run it locally
 
-## Planned Features
+Requires Node.js 22.18 or newer.
 
-- Structured DSA sheets.
-- Topic-wise coding questions.
-- Difficulty-based filtering.
-- Question completion tracking.
-- Bookmarks and personal notes.
-- Progress dashboard and analytics.
-- Learning streaks and activity tracking.
+    npm install
+    npm run dev
 
-## Technology Stack
+Open the address Vite prints (normally http://localhost:5173).
 
-### Currently Implemented
-- React
-- TypeScript
-- Vite
-- CSS
-- Git and GitHub (local Git repository initialised)
+## Scripts
 
-### Planned
-- Supabase
-- PostgreSQL
-- Tailwind CSS
-- Supabase Authentication
-- PostgreSQL Row Level Security (RLS)
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Type-check and build for production into `dist/` |
+| `npm run lint` | Check code style and common mistakes |
+| `npm test` | Run the unit tests |
 
-## Current Development Status
+Before committing, run `npm run lint`, `npm test` and `npm run build`.
 
-**Phase 1: Project Foundation and Initial Frontend**
+## Editing the directory
 
-Completed:
-- Git repository initialisation.
-- React + TypeScript + Vite setup.
-- Initial AGNEX landing page.
-- Navigation bar and hero section.
-- Features section and DSA Sheets section.
-- Get Started section and footer.
-- Basic responsive styling.
+Sheet names, creators, counts and links are in `src/data/sheets.ts`. A `null` count or
+link is a placeholder for something not yet verified.
 
-Development is ongoing. Backend integration, database setup, authentication, and other planned features will be implemented progressively.
+## Guides
 
-## Key Project Structure
-
-```text
-AGNEX/
-|-- public/
-|-- src/
-|   |-- assets/
-|   |-- App.tsx
-|   |-- App.css
-|   |-- index.css
-|   |-- main.tsx
-|-- .gitignore
-|-- eslint.config.js
-|-- index.html
-|-- package.json
-|-- package-lock.json
-|-- tsconfig.json
-|-- tsconfig.app.json
-|-- tsconfig.node.json
-|-- vite.config.ts
-|-- README.md
-```
-
-## Project Goal
-
-Build AGNEX from the ground up while learning frontend development, backend integration, database management, security, testing, scalability, and deployment.
-
-The project will be developed incrementally, with a focus on security, data safety, reliability, maintainability, and a good user experience.
+- [docs/SUPABASE_SETUP.md](docs/SUPABASE_SETUP.md): turn on accounts
+- [docs/DEPLOY.md](docs/DEPLOY.md): put the site online on Vercel
