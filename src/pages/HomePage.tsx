@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useDocumentTitle } from '../hooks/useDocumentTitle.ts'
 import ArenaIcon from '../components/arena/ArenaIcon.tsx'
+import LiveSolvers from '../components/LiveSolvers.tsx'
 import HeroCodePanel from '../components/HeroCodePanel.tsx'
 import SheetLinkList from '../components/SheetLinkList.tsx'
 
@@ -67,6 +68,7 @@ function HomePage() {
       {/* Hero Section */}
       <section className="hero-section" id="home">
         <div className="hero-copy">
+          <LiveSolvers />
           <p className="hero-tagline">
             <span aria-hidden="true">&gt;</span> Think. Code. Conquer.
           </p>

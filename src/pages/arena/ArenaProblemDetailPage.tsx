@@ -22,6 +22,7 @@ import {
   type EditorLanguage,
 } from '../../arena/starterCode.ts'
 import { formatOutcomeLabel, useArenaStudy } from '../../arena/studyStore.ts'
+import { useTrackSolving } from '../../lib/solvingPresence.ts'
 import { findArenaTopic } from '../../arena/topics.ts'
 import type { ArenaPublicQuestion, ArenaQuestionStatus } from '../../arena/types.ts'
 import ArenaCodeEditor from '../../components/arena/ArenaCodeEditor.tsx'
@@ -45,6 +46,7 @@ const MAX_SPLIT = 68
 
 function ArenaProblemWorkspace({ question }: { question: ArenaPublicQuestion }) {
   const topic = findArenaTopic(question.topicId)
+  useTrackSolving()
 
   useDocumentTitle(`${question.id}: ${question.title} | AGNEX Code Arena`)
 

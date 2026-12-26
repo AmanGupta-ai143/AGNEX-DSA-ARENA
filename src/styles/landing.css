@@ -801,3 +801,32 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.live-solvers {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 6px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-strong);
+  font-size: 0.875rem;
+}
+
+.live-solvers-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--easy-text);
+  animation: live-blink 1.4s ease-in-out infinite;
+}
+
+@keyframes live-blink {
+  50% { opacity: 0.2; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-solvers-dot { animation: none; }
+}
