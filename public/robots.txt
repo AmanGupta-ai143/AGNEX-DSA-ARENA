@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://agnex-dsa-arena-iegw.vercel.app/sitemap.xml
+Sitemap: https://agnex-dsa-arena.vercel.app/sitemap.xml
