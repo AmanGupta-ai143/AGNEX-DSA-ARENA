@@ -22,6 +22,7 @@ import {
   type EditorLanguage,
 } from '../../arena/starterCode.ts'
 import { formatOutcomeLabel, useArenaStudy } from '../../arena/studyStore.ts'
+import { supabase } from '../../lib/supabase.ts'
 import { useTrackSolving } from '../../lib/solvingPresence.ts'
 import { findArenaTopic } from '../../arena/topics.ts'
 import type { ArenaPublicQuestion, ArenaQuestionStatus } from '../../arena/types.ts'
@@ -132,12 +133,11 @@ function ArenaProblemWorkspace({ question }: { question: ArenaPublicQuestion }) 
     setConsoleOpen(true)
     setConsoleTab('result')
     setJudgeMessage('Sending to isolated judge...')
-    const res = await executeJudgeRequest({
-      questionId: question.id,
-      mode: action,
-      language: prefs.language,
-      code,
-    })
+    const session = supabase ? (await supabase.auth.getSession()).data.session : null
+    const res = await executeJudgeRequest(
+      { questionId: question.id, mode: action, language: prefs.language, code },
+      session?.access_token,
+    )
     setJudgeMessage(`${res.verdict}: ${res.message}`)
   }
 

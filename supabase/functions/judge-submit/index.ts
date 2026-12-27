@@ -12,32 +12,46 @@ import { serve } from 'https://deno.land/std@0.224.0/http/server.ts'
 const RATE_WINDOW_MS = 10_000
 const lastRequestByUser = new Map<string, number>()
 
+const cors = {
+  'Access-Control-Allow-Origin': '*', // Tighten to your site's address if you like.
+  'Access-Control-Allow-Headers': 'authorization, content-type, apikey',
+  'Access-Control-Allow-Methods': 'POST, OPTIONS',
+}
+
+function reply(body: unknown, status = 200) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { ...cors, 'Content-Type': 'application/json' },
+  })
+}
+
 serve(async (req: Request) => {
-  if (req.method !== 'POST') {
-    return new Response(JSON.stringify({ error: 'Method not allowed' }), { status: 405 })
-  }
+  if (req.method === 'OPTIONS') return new Response('ok', { headers: cors })
+  if (req.method !== 'POST') return reply({ error: 'Method not allowed' }, 405)
 
-  const authHeader = req.headers.get('Authorization')
-  if (!authHeader?.startsWith('Bearer ')) {
-    return new Response(JSON.stringify({ error: 'Authentication required' }), { status: 401 })
-  }
+  // Ask Supabase Auth who this token belongs to.
+  // @ts-expect-error Deno global
+  const env = (name: string): string => Deno.env.get(name) ?? ''
+  const who = await fetch(`${env('SUPABASE_URL')}/auth/v1/user`, {
+    headers: {
+      apikey: env('SUPABASE_ANON_KEY'),
+      Authorization: req.headers.get('Authorization') ?? '',
+    },
+  })
+  if (!who.ok) return reply({ error: 'Authentication required' }, 401)
+  const userKey: string = (await who.json()).id
 
-  const userKey = authHeader.slice(7, 39)
   const now = Date.now()
   const prev = lastRequestByUser.get(userKey) ?? 0
-  if (now - prev < RATE_WINDOW_MS) {
-    return new Response(JSON.stringify({ error: 'Rate limit exceeded' }), { status: 429 })
-  }
+  if (now - prev < RATE_WINDOW_MS) return reply({ error: 'Rate limit exceeded' }, 429)
   lastRequestByUser.set(userKey, now)
 
+  // @ts-expect-error Deno global
   const sandboxUrl = Deno.env.get('SANDBOX_JUDGE_URL')
   if (!sandboxUrl) {
-    return new Response(
-      JSON.stringify({
-        verdict: 'Service Unavailable',
-        message: 'SANDBOX_JUDGE_URL is not configured on the server.',
-      }),
-      { status: 503, headers: { 'Content-Type': 'application/json' } },
+    return reply(
+      { verdict: 'Service Unavailable', message: 'SANDBOX_JUDGE_URL is not configured on the server.' },
+      503,
     )
   }
 
@@ -57,8 +71,5 @@ serve(async (req: Request) => {
   })
 
   const result = await sandboxRes.json()
-  return new Response(JSON.stringify(result), {
-    status: 200,
-    headers: { 'Content-Type': 'application/json' },
-  })
+  return reply(result)
 })

@@ -1,3 +1,4 @@
+import ProgressSync from './ProgressSync.tsx'
 import { Outlet } from 'react-router-dom'
 import Footer from './Footer.tsx'
 import Navbar from './Navbar.tsx'
@@ -13,6 +14,7 @@ function Layout() {
       </a>
       <Navbar />
       <main id="main-content" tabIndex={-1}>
+        <ProgressSync />
         <Outlet />
       </main>
       <Footer />

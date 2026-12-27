@@ -2,8 +2,11 @@
 
 **Think. Code. Conquer.**
 
-AGNEX is a directory of popular DSA preparation sheets. Each card links to the sheet on
-its original website. AGNEX does not store or reproduce any sheet's questions.
+AGNEX is a DSA practice platform: a 19-stage roadmap, 100 original questions with hints
+and editorials, a code editor, a progress dashboard, and a directory of popular DSA sheets
+(linked, not copied). Running and judging code needs a separate sandbox and is not set up yet.
+
+Live site: https://agnex-dsa-arena-iegw.vercel.app/
 
 Built with React, TypeScript and Vite. Accounts use Supabase and are optional.
 

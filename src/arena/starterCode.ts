@@ -49,14 +49,10 @@ export function getStarterCode(
 
 import java.util.*;
 
-public class Solution {
-    public static void ${fnName}() {
-        // Write your solution here
-    }
-
+public class Main {
     public static void main(String[] args) {
-        // Optional local dry run
-        ${fnName}();
+        Scanner in = new Scanner(System.in);
+        // Read the input, solve, then print the answer
     }
 }
 `
@@ -67,14 +63,10 @@ public class Solution {
 #include <bits/stdc++.h>
 using namespace std;
 
-void ${fnName}() {
-    // Write your solution here
-}
-
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
-    ${fnName}();
+    // Read with cin, solve, then print the answer
     return 0;
 }
 `
@@ -82,23 +74,26 @@ int main() {
       return `# ${header}
 # Target: Time ${question.timeComplexity} | Space ${question.spaceComplexity}
 
-def ${pyName}():
-    # Write your solution here
+import sys
+
+def ${pyName}(data):
+    # data is a list of the input tokens; return the answer
     pass
 
 
 if __name__ == "__main__":
-    ${pyName}()
+    print(${pyName}(sys.stdin.read().split()))
 `
     case 'javascript':
       return `// ${header}
 // Target: Time ${question.timeComplexity} | Space ${question.spaceComplexity}
 
-function ${fnName}() {
-  // Write your solution here
+function ${fnName}(data) {
+  // data is an array of the input tokens; return the answer
 }
 
-export { ${fnName} }
+const data = require('fs').readFileSync(0, 'utf8').trim().split(/\\s+/)
+console.log(${fnName}(data))
 `
   }
 }
