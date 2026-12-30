@@ -6,7 +6,7 @@ AGNEX is a DSA practice platform: a 19-stage roadmap, 100 original questions wit
 and editorials, a code editor, a progress dashboard, and a directory of popular DSA sheets
 (linked, not copied). Running and judging code needs a separate sandbox and is not set up yet.
 
-Live site: https://agnex-dsa-arena-iegw.vercel.app/
+Live site: https://agnex.amanguptadev.me/
 
 Built with React, TypeScript and Vite. Accounts use Supabase and are optional.
 

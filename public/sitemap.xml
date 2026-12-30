@@ -1,333 +1,333 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/</loc>
+    <loc>https://agnex.amanguptadev.me/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena</loc>
+    <loc>https://agnex.amanguptadev.me/arena</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/roadmap</loc>
+    <loc>https://agnex.amanguptadev.me/arena/roadmap</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/placement</loc>
+    <loc>https://agnex.amanguptadev.me/arena/placement</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/sheets</loc>
+    <loc>https://agnex.amanguptadev.me/sheets</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/largest-sensor-reading</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/largest-sensor-reading</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/runner-up-score</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/runner-up-score</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/mirror-grid-ring</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/mirror-grid-ring</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/stable-run-counter</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/stable-run-counter</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/halving-loop-steps</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/halving-loop-steps</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/duplicate-check-tradeoff</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/duplicate-check-tradeoff</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/range-sum-query-engine</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/range-sum-query-engine</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/reverse-ledger-digits</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/reverse-ledger-digits</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/shared-gear-cycle</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/shared-gear-cycle</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/count-prime-ids</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/count-prime-ids</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/fast-modular-power</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/fast-modular-power</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/trailing-zeros-factorial-base</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/trailing-zeros-factorial-base</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/balanced-running-sum</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/balanced-running-sum</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/reverse-array-in-place</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/reverse-array-in-place</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/compact-sorted-ids</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/compact-sorted-ids</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/missing-badge-number</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/missing-badge-number</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/rotate-shelf-slots</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/rotate-shelf-slots</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/maximum-contiguous-gain</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/maximum-contiguous-gain</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/best-single-trade-window</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/best-single-trade-window</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/product-excluding-self</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/product-excluding-self</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/peak-interval-capacity</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/peak-interval-capacity</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/rain-basin-capacity</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/rain-basin-capacity</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/reverse-token-string</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/reverse-token-string</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/alphanumeric-mirror-check</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/alphanumeric-mirror-check</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/shared-command-prefix</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/shared-command-prefix</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/frequency-match-words</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/frequency-match-words</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/run-length-log-pack</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/run-length-log-pack</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/longest-unique-substring</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/longest-unique-substring</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/minimum-window-signature</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/minimum-window-signature</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/first-unique-badge</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/first-unique-badge</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/complement-pair-indices</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/complement-pair-indices</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/group-log-signatures</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/group-log-signatures</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/count-target-subarrays</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/count-target-subarrays</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/longest-consecutive-streak</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/longest-consecutive-streak</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/equal-zero-one-balance</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/equal-zero-one-balance</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/push-zeros-to-tail</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/push-zeros-to-tail</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/pair-within-budget</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/pair-within-budget</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/three-way-priority-split</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/three-way-priority-split</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/widest-reservoir-pair</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/widest-reservoir-pair</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/unique-zero-triplets</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/unique-zero-triplets</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/max-average-streak</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/max-average-streak</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/longest-calm-segment</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/longest-calm-segment</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/max-flipped-ones-span</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/max-flipped-ones-span</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/distinct-k-subarray-max</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/distinct-k-subarray-max</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/sliding-window-peak-deque</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/sliding-window-peak-deque</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/linear-first-match</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/linear-first-match</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/classic-binary-search</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/classic-binary-search</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/first-and-last-occurrence</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/first-and-last-occurrence</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/search-rotated-sorted</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/search-rotated-sorted</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/find-peak-signal</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/find-peak-signal</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/search-sorted-matrix</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/search-sorted-matrix</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/minimum-batch-bandwidth</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/minimum-batch-bandwidth</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/merge-overlapping-windows</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/merge-overlapping-windows</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/stable-merge-sort</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/stable-merge-sort</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/quick-partition-sort</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/quick-partition-sort</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/count-out-of-order-pairs</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/count-out-of-order-pairs</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/generate-power-subsets</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/generate-power-subsets</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/all-distinct-permutations</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/all-distinct-permutations</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/target-sum-combinations</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/target-sum-combinations</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/grid-word-search</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/grid-word-search</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/place-n-non-attacking-queens</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/place-n-non-attacking-queens</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/reverse-singly-chain</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/reverse-singly-chain</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/middle-node-runner</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/middle-node-runner</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/detect-circular-chain</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/detect-circular-chain</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/merge-sorted-chains</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/merge-sorted-chains</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/remove-kth-from-tail</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/remove-kth-from-tail</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/sum-reversed-digit-lists</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/sum-reversed-digit-lists</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/balanced-bracket-parser</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/balanced-bracket-parser</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/fifo-queue-two-stacks</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/fifo-queue-two-stacks</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/next-warmer-reading</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/next-warmer-reading</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/constant-time-min-stack</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/constant-time-min-stack</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/largest-histogram-bar-rect</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/largest-histogram-bar-rect</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/binary-tree-traversals</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/binary-tree-traversals</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/maximum-tree-depth</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/maximum-tree-depth</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/level-order-bfs-layers</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/level-order-bfs-layers</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/tree-diameter-and-balance</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/tree-diameter-and-balance</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/validate-bst-bounds</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/validate-bst-bounds</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/lowest-common-ancestor-tree</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/lowest-common-ancestor-tree</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/serialize-deserialize-tree</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/serialize-deserialize-tree</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/kth-largest-in-array</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/kth-largest-in-array</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/merge-k-sorted-streams</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/merge-k-sorted-streams</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/running-stream-median</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/running-stream-median</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/assign-resource-cookies</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/assign-resource-cookies</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/activity-room-scheduling</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/activity-room-scheduling</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/jump-reachability-hops</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/jump-reachability-hops</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/circular-fuel-tour</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/circular-fuel-tour</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/graph-bfs-dfs-traversal</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/graph-bfs-dfs-traversal</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/count-grid-islands</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/count-grid-islands</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/course-topological-order</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/course-topological-order</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/dijkstra-shortest-routes</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/dijkstra-shortest-routes</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/dsu-network-connectivity</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/dsu-network-connectivity</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/minimum-spanning-cable-cost</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/minimum-spanning-cable-cost</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/fibonacci-climbing-steps</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/fibonacci-climbing-steps</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/min-cost-stair-climb</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/min-cost-stair-climb</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/non-adjacent-loot-max</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/non-adjacent-loot-max</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/minimum-coins-for-amount</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/minimum-coins-for-amount</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/lis-and-lcs-subsequences</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/lis-and-lcs-subsequences</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/string-edit-distance-2d</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/string-edit-distance-2d</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/single-unique-xor</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/single-unique-xor</loc>
   </url>
   <url>
-    <loc>https://agnex-dsa-arena-iegw.vercel.app/arena/problems/prefix-trie-autocomplete</loc>
+    <loc>https://agnex.amanguptadev.me/arena/problems/prefix-trie-autocomplete</loc>
   </url>
 </urlset>
